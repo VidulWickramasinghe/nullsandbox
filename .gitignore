@@ -1,0 +1,69 @@
+# .gitignore - AI Sentinel Guardrail
+
+# Database backups and sensitive data
+*.sql.backup
+*.sql.gz
+backup/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+*.env
+config.local.php
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+error_log
+access_log
+php_errors.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Test coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+
+# Session data
+sessions/
